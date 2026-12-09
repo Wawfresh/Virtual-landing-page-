@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-brand: "Barlow Condensed", sans-serif;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #ffffff;
+    background-color: #050505;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+}
+
+.font-brand {
+  font-family: var(--font-brand);
+}
+
+.red-card-glow {
+  border: 1.5px solid rgba(235, 20, 20, 0.85);
+  box-shadow:
+    0 0 22px rgba(229, 9, 20, 0.35),
+    inset 0 0 14px rgba(229, 9, 20, 0.15);
+}
+
+.red-btn-glow {
+  background: linear-gradient(180deg, #f0141e 0%, #c9040d 100%);
+  box-shadow:
+    0 4px 20px rgba(235, 15, 25, 0.5),
+    inset 0 1px 1px rgba(255, 255, 255, 0.28);
+}
+
+.red-btn-glow:hover {
+  background: linear-gradient(180deg, #ff1f29 0%, #d90710 100%);
+  box-shadow:
+    0 6px 26px rgba(245, 20, 30, 0.68),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.red-circle-glow {
+  background: radial-gradient(circle at 35% 30%, #ff3b3b 0%, #d90416 70%, #9e000c 100%);
+  box-shadow: 0 0 16px rgba(235, 15, 25, 0.65);
+}

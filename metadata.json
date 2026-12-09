@@ -1,0 +1,6 @@
+{
+  "name": "Instant Virtuals — MR STANLEY V.P.F",
+  "description": "Upload your SportyBet screenshot and get AI-assisted match predictions in seconds. Join MR STANLEY V.P.F on Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
